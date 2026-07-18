@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ryan Decoration — Jasa dekorasi pernikahan dan event profesional. Wujudkan momen tak terlupakan bersama tim kreatif kami. Konsultasi gratis via WhatsApp." />
+  <meta name="keywords" content="dekorasi pernikahan, event organizer, wedding decoration, dekorasi ulang tahun, dekorasi wisuda, Ryan Decoration" />
+  <meta property="og:title" content="Ryan Decoration — Awal dari Perjalanan Selamanya" />
+  <meta property="og:description" content="Dekorasi pernikahan & event profesional yang memukau. Wujudkan impian Anda bersama Ryan Decoration." />
+  <meta property="og:type" content="website" />
+  <title>Ryan Decoration — Awal dari Perjalanan Selamanya</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">Ryan Decoration</div>
+      <div class="preloader-line"></div>
+    </div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="#hero" class="nav-logo" aria-label="Ryan Decoration Home">Ryan Decoration</a>
+
+    <ul class="nav-links">
+      <li><a href="#portfolio">Portofolio</a></li>
+      <li><a href="#services">Layanan</a></li>
+      <li><a href="#about">Tentang Kami</a></li>
+      <li><a href="#collaboration">Kolaborasi</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li>
+        <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20dekorasi%20acara%20saya." 
+           target="_blank" rel="noopener" class="nav-cta" id="nav-wa-btn">Konsultasi Gratis</a>
+      </li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile Navigation">
+    <a href="#portfolio" class="mobile-link">Portofolio</a>
+    <a href="#services" class="mobile-link">Layanan</a>
+    <a href="#about" class="mobile-link">Tentang Kami</a>
+    <a href="#collaboration" class="mobile-link">Kolaborasi</a>
+    <a href="#faq" class="mobile-link">FAQ</a>
+    <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20konsultasi%20gratis." 
+       target="_blank" rel="noopener" class="mobile-link" style="color: var(--gold) !important;">Konsultasi Gratis</a>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="hero" aria-label="Hero Section">
+
+    <!-- Video Background -->
+    <div class="hero-video-wrapper">
+      <!-- 
+        VIDEO INSTRUCTIONS:
+        Letakkan file video Anda di folder yang sama dengan index.html.
+        Ganti "hero-bg.mp4" dengan nama file video Anda.
+        Format yang didukung: .mp4 (H.264), .webm
+        Resolusi rekomendasi: 1920x1080 atau lebih tinggi.
+      -->
+      <video 
+        id="hero-video"
+        autoplay 
+        muted 
+        loop 
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+        poster="hero-poster.jpg"
+      >
+        <source src="hero-bg.mp4" type="video/mp4" />
+        <!-- Fallback jika video tidak tersedia -->
+        <div style="width:100%;height:100%;background:linear-gradient(135deg,#2D2016,#1A1410);"></div>
+      </video>
+    </div>
+
+    <!-- Particle Canvas for Floating Orbs (Idea 1) -->
+    <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+
+    <!-- Overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <span class="hero-badge">Wedding & Event Decoration</span>
+
+      <h1 class="hero-brand" aria-label="Ryan Decoration">
+        <span class="hero-brand-line1">Ryan</span>
+        <span class="hero-brand-line2">Decoration</span>
+      </h1>
+
+      <div class="hero-divider" aria-hidden="true">
+        <div class="hero-divider-line"></div>
+        <span class="hero-divider-icon">✦</span>
+        <div class="hero-divider-line"></div>
+      </div>
+
+      <p class="hero-tagline">
+        Awal dari Perjalanan Selamanya,<br>
+        Dirancang dengan Keindahan yang Tak Terlupakan
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20dekorasi%20acara%20saya." 
+           target="_blank" rel="noopener"
+           class="btn-primary" id="hero-cta-wa">
+          <span>💬</span> Konsultasi Gratis
+        </a>
+        <a href="#portfolio" class="btn-outline" id="hero-cta-porto">
+          <span>✦</span> Lihat Portofolio
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-scroll-indicator" onclick="scrollToSection('portfolio')" aria-label="Scroll down">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ==================== PORTFOLIO SECTION ==================== -->
+  <section id="portfolio" aria-label="Portfolio Section">
+    <!-- Background image dengan blur -->
+    <div class="portfolio-bg" aria-hidden="true"></div>
+
+    <div class="section-header reveal">
+      <span class="section-badge">Karya Terbaik Kami</span>
+      <h2 class="section-title">Setiap Momen, Sebuah Mahakarya</h2>
+      <p class="section-subtitle">
+        Lihat bagaimana kami mengubah ruang biasa menjadi kenangan yang tak terlupakan. 
+        Geser setiap karya untuk melihat lebih banyak.
+      </p>
+    </div>
+
+    <div class="portfolio-layout">
+      <!-- Kiri: HP Mockup -->
+      <div class="portfolio-iphone-mockup reveal-left">
+        <div class="iphone-frame">
+          <div class="iphone-notch"></div>
+          <div class="iphone-screen">
+            <!-- Gambar Instagram Profil, disesuaikan agar full -->
+            <img src="ig-profile.jpg" alt="Instagram Ryan Decoration" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Kanan: Slider Portofolio -->
+      <div class="portfolio-content-right reveal-right">
+        <div class="portfolio-slider-wrapper">
+          <div class="portfolio-track" id="portfolio-track">
+
+        <!-- Thumb 1: Pernikahan Mewah -->
+        <div class="portfolio-thumb reveal" onclick="openPortfolioModal(0)">
+          <img src="porto-1a.jpg" onerror="this.src='https://placehold.co/600x500/C9A96E/FAF7F2?text=Foto+1'" alt="Pernikahan Mewah" loading="lazy" />
+          <div class="thumb-overlay">
+            <div class="thumb-category">Dekorasi Pernikahan</div>
+            <h3 class="thumb-title">The Intimate Elegance</h3>
+            <span class="thumb-btn">Lihat Detail ➔</span>
+          </div>
+        </div>
+
+        <!-- Thumb 2: Outdoor Garden -->
+        <div class="portfolio-thumb reveal">
+          <img src="porto-2a.jpg" onerror="this.src='https://placehold.co/600x500/8B7355/FAF7F2?text=Garden+1'" alt="Outdoor Garden" loading="lazy" onclick="openPortfolioModal(1)" />
+          <div class="thumb-overlay" onclick="openPortfolioModal(1)">
+            <div class="thumb-category">Outdoor Intimat</div>
+            <h3 class="thumb-title">Enchanted Garden Party</h3>
+            <span class="thumb-btn">Lihat Detail ➔</span>
+          </div>
+        </div>
+
+        <!-- Thumb 3:  -->
+        <div class="portfolio-thumb reveal">
+          <img src="porto-3a.jpg" onerror="this.src='https://placehold.co/600x500/D4A8C7/2D2016?text=Birthday+1'" alt="Traditional Garden Party:" loading="lazy" onclick="openPortfolioModal(2)" />
+          <div class="thumb-overlay" onclick="openPortfolioModal(2)">
+            <div class="thumb-category">Outdoor Wedding</div>
+            <h3 class="thumb-title">Traditional Garden Party:</h3>
+            <span class="thumb-btn">Lihat Detail ➔</span>
+          </div>
+        </div>
+
+        <!-- Thumb 4: Corporate -->
+        <div class="portfolio-thumb reveal">
+          <img src="porto-4a.jpg" onerror="this.src='https://placehold.co/600x500/5B8DB8/FAF7F2?text=Corporate+1'" alt="Wedding" loading="lazy" onclick="openPortfolioModal(3)" />
+          <div class="thumb-overlay" onclick="openPortfolioModal(3)">
+            <div class="thumb-category">Grand Wedding</div>
+            <h3 class="thumb-title">The Grand Ballroom Elegance</h3>
+            <span class="thumb-btn">Lihat Detail ➔</span>
+          </div>
+        </div>
+
+      </div><!-- end portfolio-track -->
+
+          <!-- Portfolio Navigation -->
+          <div class="portfolio-nav reveal">
+            <button class="portfolio-btn" id="porto-prev" aria-label="Karya sebelumnya">&#8592;</button>
+            <div class="portfolio-dots-bar" id="portfolio-dots-bar" role="tablist">
+              <div class="portfolio-dot active" role="tab" aria-label="Karya 1"></div>
+              <div class="portfolio-dot" role="tab" aria-label="Karya 2"></div>
+              <div class="portfolio-dot" role="tab" aria-label="Karya 3"></div>
+              <div class="portfolio-dot" role="tab" aria-label="Karya 4"></div>
+            </div>
+            <button class="portfolio-btn" id="porto-next" aria-label="Karya selanjutnya">&#8594;</button>
+          </div>
+
+        </div> <!-- end portfolio-slider-wrapper -->
+      </div> <!-- end portfolio-content-right -->
+    </div> <!-- end portfolio-layout -->
+
+  </section>
+
+  <!-- ==================== SERVICES SECTION ==================== -->
+  <section id="services" aria-label="Services Section">
+    <div class="section-header reveal">
+      <span class="section-badge">Layanan Kami</span>
+      <h2 class="section-title">Semua Momen, Kami Percantik</h2>
+      <p class="section-subtitle">
+        Tidak hanya pernikahan — setiap acara spesial Anda layak mendapatkan sentuhan terbaik dari tim kami.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <span class="service-icon">💍</span>
+        <h3 class="service-name">Dekorasi Pernikahan</h3>
+        <p class="service-desc">Pelaminan, backdrop akad, meja resepsi, aisle, centerpiece, hingga dekorasi gedung lengkap. Kami wujudkan hari paling sakral dalam hidupmu.</p>
+        <span class="service-price">Mulai Rp 75 Juta</span>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="service-icon">🎂</span>
+        <h3 class="service-name">Birthday & Sweet Seventeen</h3>
+        <p class="service-desc">Backdrop ulang tahun, balloon decoration, dessert table, photo booth, dan party setup yang instagramable dan berkesan.</p>
+        <span class="service-price">Mulai Rp 10 Juta</span>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="service-icon">🎓</span>
+        <h3 class="service-name">Wisuda & Graduation</h3>
+        <p class="service-desc">Dekorasi studio foto wisuda, backdrop custom nama, properti foto cantik, hingga setup garden wisuda keluarga yang elegan.</p>
+        <span class="service-price">Mulai Rp 5 Juta</span>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="service-icon">🏢</span>
+        <h3 class="service-name">Corporate & Gala Dinner</h3>
+        <p class="service-desc">Stage setup, backdrop branded, centerpiece formal, table setting mewah, dan lighting dramatis untuk event perusahaan yang berkesan.</p>
+        <span class="service-price">Custom Budget</span>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="service-icon">🌺</span>
+        <h3 class="service-name">Aqiqah & Sunatan</h3>
+        <p class="service-desc">Dekorasi tradisional yang tetap estetik modern. Backdrop foto, meja hidangan, dan area duduk tamu yang nyaman dan indah.</p>
+        <span class="service-price">Mulai Rp 5 Juta</span>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="service-icon">🎊</span>
+        <h3 class="service-name">Event Spesial Lainnya</h3>
+        <p class="service-desc">Lamaran, baby shower, anniversary, reuni, pesta perpisahan, dan setiap momen yang ingin kamu jadikan tak terlupakan.</p>
+        <span class="service-price">Mulai Rp 7 Juta</span>
+      </div>
+
+    </div>
+
+    <!-- Packages -->
+    <div class="section-header reveal" style="margin-top: 5rem;">
+      <span class="section-badge">Paket Tersedia</span>
+      <h2 class="section-title">Pilih Paket yang Sesuai</h2>
+      <p class="section-subtitle">Harga transparan, tanpa biaya tersembunyi. Konsultasi untuk harga custom sesuai kebutuhanmu.</p>
+    </div>
+
+    <div class="packages-grid">
+
+      <div class="package-card reveal">
+        <div class="package-tier">Paket Dasar</div>
+        <div class="package-name">Silver</div>
+        <div class="package-price">Mulai Rp 75 Jt</div>
+        <div class="package-note">*Tergantung kebutuhan & lokasi</div>
+        <div class="package-divider"></div>
+        <ul class="package-features">
+          <li>Backdrop pelaminan / backdrop event</li>
+          <li>Dekorasi meja resepsi (10 meja)</li>
+          <li>Bunga artificial pilihan</li>
+          <li>Basic lighting setup</li>
+          <li>Tim instalasi & deinstalasi</li>
+          <li>Konsultasi desain 1x</li>
+        </ul>
+      </div>
+
+      <div class="package-card featured reveal">
+        <div class="package-popular">⭐ Terpopuler</div>
+        <div class="package-tier" style="color: var(--gold-light) !important;">Paket Unggulan</div>
+        <div class="package-name">Gold</div>
+        <div class="package-price">Mulai Rp 100 Jt</div>
+        <div class="package-note" style="color: rgba(255,255,255,0.5) !important;">*Harga pernikahan, custom tersedia</div>
+        <div class="package-divider"></div>
+        <ul class="package-features">
+          <li>Semua fitur paket Silver</li>
+          <li>Bunga segar premium pilihan</li>
+          <li>Aisle decoration lengkap</li>
+          <li>Dekorasi meja resepsi (20 meja)</li>
+          <li>Lighting dramatis & uplighting</li>
+          <li>Photo booth backdrop</li>
+          <li>Konsultasi desain 3x</li>
+          <li>Site visit lokasi</li>
+        </ul>
+      </div>
+
+      <div class="package-card reveal">
+        <div class="package-tier">Paket Premium</div>
+        <div class="package-name">Platinum</div>
+        <div class="package-price">Mulai Rp 300+ Jt</div>
+        <div class="package-note">*Full setup eksklusif</div>
+        <div class="package-divider"></div>
+        <ul class="package-features">
+          <li>Semua fitur paket Gold</li>
+          <li>Full venue transformation</li>
+          <li>Instalasi custom &amp; unik</li>
+          <li>Floral wall &amp; hanging installation</li>
+          <li>Premium sound &amp; lighting</li>
+          <li>Dedicated project manager</li>
+          <li>Konsultasi tak terbatas</li>
+          <li>Garansi kepuasan klien</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top: 2.5rem;" class="reveal">
+      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+        Tidak menemukan paket yang sesuai? Semua harga dapat dikustomisasi sesuai kebutuhan dan budget Anda.
+      </p>
+      <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20tanya%20mengenai%20paket%20dan%20harga%20dekorasi." 
+         target="_blank" rel="noopener" class="btn-primary" id="services-cta" style="display: inline-flex;">
+        💬 Diskusi Harga Custom
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT / WHY US ==================== -->
+  <section id="about" aria-label="About Section">
+    <div class="about-wrapper">
+
+      <div class="about-intro reveal-left">
+        <span class="section-badge" style="text-align: left; display: block;">Tentang Kami</span>
+        <h2 class="section-title" style="text-align: left;">Bukan Sekadar Dekorasi,<br>Ini Sebuah Seni</h2>
+        <div class="about-tagline">Ryan Decoration</div>
+        <p class="about-text">
+          Kami adalah tim dekorator berpengalaman yang percaya setiap acara memiliki jiwa dan ceritanya sendiri. 
+          Sejak awal berdiri, kami telah membantu ratusan pasangan dan keluarga mewujudkan impian mereka menjadi 
+          kenyataan yang indah — dengan sentuhan kreatif, ketepatan waktu, dan dedikasi penuh.
+        </p>
+        <p class="about-text">
+          Dari dekorasi pernikahan mewah hingga pesta ulang tahun yang intim, setiap detail kami rancang 
+          dengan penuh cinta dan profesionalisme. Karena bagi kami, kepuasan Anda adalah standar tertinggi kami.
+        </p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-number">200+</span>
+            <span class="stat-label">Acara Sukses</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5★</span>
+            <span class="stat-label">Rating Klien</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">7+</span>
+            <span class="stat-label">Tahun Pengalaman</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="usp-list reveal-right">
+        <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
+          <span class="section-badge" style="display: block; text-align: left;">Keunggulan Kami</span>
+          <h3 class="section-title" style="font-size: 1.8rem; text-align: left;">Mengapa Memilih<br>Ryan Decoration?</h3>
+        </div>
+
+        <div class="usp-item">
+          <div class="usp-icon">01</div>
+          <div class="usp-content">
+            <div class="usp-title">Ketepatan Waktu Tanpa Kompromi</div>
+            <p class="usp-desc">Kami berkomitmen penuh pada jadwal yang disepakati. Tim kami hadir lebih awal, bekerja efisien, dan menyelesaikan setup tepat waktu — bahkan melebihi ekspektasi.</p>
+          </div>
+        </div>
+
+        <div class="usp-item">
+          <div class="usp-icon">02</div>
+          <div class="usp-content">
+            <div class="usp-title">Desain Anti-Mainstream & Selalu Unik</div>
+            <p class="usp-desc">Kami tidak copy-paste desain orang lain. Setiap konsep kami lahirkan dari riset tren, pemahaman karakter klien, dan kreativitas tanpa batas.</p>
+          </div>
+        </div>
+
+        <div class="usp-item">
+          <div class="usp-icon">03</div>
+          <div class="usp-content">
+            <div class="usp-title">Material Berkualitas, Hasil Memukau</div>
+            <p class="usp-desc">Kami hanya menggunakan material premium — bunga segar pilihan, kain berkualitas, dan properti dekorasi terbaik yang menghasilkan tampilan prestige.</p>
+          </div>
+        </div>
+
+        <div class="usp-item">
+          <div class="usp-icon">04</div>
+          <div class="usp-content">
+            <div class="usp-title">Komunikasi Terbuka & Transparan</div>
+            <p class="usp-desc">Dari konsultasi awal hingga hari H, kami selalu siap dihubungi. Progress update rutin, tidak ada kejutan di hari acara.</p>
+          </div>
+        </div>
+
+        <div class="usp-item">
+          <div class="usp-icon">05</div>
+          <div class="usp-content">
+            <div class="usp-title">Melayani Luar Kota & Area Luas</div>
+            <p class="usp-desc">Kami siap hadir ke manapun untuk mewujudkan acara impian Anda. Luar kota? Bukan masalah — kami bawa tim lengkap ke lokasi Anda.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COLLABORATION ==================== -->
+  <section id="collaboration" aria-label="Collaboration Section">
+    <div class="section-header reveal">
+      <span class="section-badge">Jaringan Vendor</span>
+      <h2 class="section-title">Dipercaya & Berkolaborasi<br>dengan Vendor Terbaik</h2>
+      <p class="section-subtitle">
+        Kami memiliki jaringan vendor terpercaya yang siap melengkapi acara Anda menjadi sempurna dari A sampai Z.
+      </p>
+    </div>
+
+    <div class="vendor-slider-wrapper reveal">
+      <!-- vendor-marquee: isi duplikat 2x agar loop mulus -->
+      <div class="vendor-marquee" id="vendor-marquee">
+
+        <!-- SET 1 (asli) -->
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-1.jpg" onerror="this.style.display='none';this.parentElement.setAttribute('data-icon','📸')" alt="Studio Foto Elora" /></div>
+          <div class="vendor-name">Studio Foto Elora</div>
+          <div class="vendor-type">Photography</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-2.jpg" onerror="this.style.display='none'" alt="Harmoni Music" /></div>
+          <div class="vendor-name">Harmoni Music</div>
+          <div class="vendor-type">Entertainment</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-3.jpg" onerror="this.style.display='none'" alt="Raja Catering" /></div>
+          <div class="vendor-name">Raja Catering</div>
+          <div class="vendor-type">Catering</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-4.jpg" onerror="this.style.display='none'" alt="MUA by Sari" /></div>
+          <div class="vendor-name">MUA by Sari</div>
+          <div class="vendor-type">Make Up Artist</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-5.jpg" onerror="this.style.display='none'" alt="Cinematic Reel" /></div>
+          <div class="vendor-name">Cinematic Reel</div>
+          <div class="vendor-type">Videography</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-6.jpg" onerror="this.style.display='none'" alt="GrandHall Venue" /></div>
+          <div class="vendor-name">GrandHall Venue</div>
+          <div class="vendor-type">Gedung &amp; Venue</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-7.jpg" onerror="this.style.display='none'" alt="Pastry Heaven" /></div>
+          <div class="vendor-name">Pastry Heaven</div>
+          <div class="vendor-type">Wedding Cake</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-8.jpg" onerror="this.style.display='none'" alt="Florist Nusantara" /></div>
+          <div class="vendor-name">Florist Nusantara</div>
+          <div class="vendor-type">Florist Premium</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-9.jpg" onerror="this.style.display='none'" alt="Atelier Busana" /></div>
+          <div class="vendor-name">Atelier Busana</div>
+          <div class="vendor-type">Wedding Dress</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-10.jpg" onerror="this.style.display='none'" alt="Undangan Eksklusif" /></div>
+          <div class="vendor-name">Undangan Eksklusif</div>
+          <div class="vendor-type">Invitation</div>
+        </div>
+
+        <!-- SET 2 (duplikat untuk loop mulus) -->
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-1.jpg" onerror="this.style.display='none'" alt="Studio Foto Elora" /></div>
+          <div class="vendor-name">Studio Foto Elora</div>
+          <div class="vendor-type">Photography</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-2.jpg" onerror="this.style.display='none'" alt="Harmoni Music" /></div>
+          <div class="vendor-name">Harmoni Music</div>
+          <div class="vendor-type">Entertainment</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-3.jpg" onerror="this.style.display='none'" alt="Raja Catering" /></div>
+          <div class="vendor-name">Raja Catering</div>
+          <div class="vendor-type">Catering</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-4.jpg" onerror="this.style.display='none'" alt="MUA by Sari" /></div>
+          <div class="vendor-name">Khadijahazzahra_MaSkeup</div>
+          <div class="vendor-type">Make Up Artist</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-5.jpg" onerror="this.style.display='none'" alt="Cinematic Reel" /></div>
+          <div class="vendor-name">Cinematic Reel</div>
+          <div class="vendor-type">Videography</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-6.jpg" onerror="this.style.display='none'" alt="GrandHall Venue" /></div>
+          <div class="vendor-name">GrandHall Venue</div>
+          <div class="vendor-type">Gedung &amp; Venue</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-7.jpg" onerror="this.style.display='none'" alt="Pastry Heaven" /></div>
+          <div class="vendor-name">Pastry Heaven</div>
+          <div class="vendor-type">Wedding Cake</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-8.jpg" onerror="this.style.display='none'" alt="Florist Nusantara" /></div>
+          <div class="vendor-name">Florist Nusantara</div>
+          <div class="vendor-type">Florist Premium</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-9.jpg" onerror="this.style.display='none'" alt="Atelier Busana" /></div>
+          <div class="vendor-name">Atelier Busana</div>
+          <div class="vendor-type">Wedding Dress</div>
+        </div>
+
+        <div class="vendor-card">
+          <div class="vendor-avatar"><img src="vendor-10.jpg" onerror="this.style.display='none'" alt="Undangan Eksklusif" /></div>
+          <div class="vendor-name">Undangan Eksklusif</div>
+          <div class="vendor-type">Invitation</div>
+        </div>
+
+      </div><!-- end vendor-marquee -->
+    </div><!-- end vendor-slider-wrapper -->
+
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section class="faq-section" id="faq" aria-label="FAQ Section">
+    <div class="section-header reveal">
+      <span class="section-badge">Pertanyaan Umum</span>
+      <h2 class="section-title">Yang Sering Ditanyakan</h2>
+      <p class="section-subtitle">Kami jawab semua pertanyaanmu di sini. Masih ada yang kurang jelas? Langsung chat kami!</p>
+    </div>
+
+    <div class="faq-list reveal">
+
+      <div class="faq-item" id="faq-1">
+        <button class="faq-question" onclick="toggleFAQ('faq-1')" aria-expanded="false" aria-controls="faq-answer-1">
+          <span class="faq-q-text">Apakah Ryan Decoration bisa melayani klien di luar kota?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-1" role="region">
+          <p>
+            <strong>Ya, tentu saja!</strong> Kami siap melayani klien dari seluruh wilayah Indonesia. Tim kami berpengalaman 
+            dalam manajemen event luar kota, termasuk koordinasi logistik, transportasi material, dan akomodasi tim. 
+            Biaya perjalanan akan dikomunikasikan secara transparan sejak awal konsultasi, tanpa biaya tersembunyi.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-2">
+        <button class="faq-question" onclick="toggleFAQ('faq-2')" aria-expanded="false" aria-controls="faq-answer-2">
+          <span class="faq-q-text">Berapa bulan sebelumnya kami harus melakukan booking?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-2" role="region">
+          <p>
+            Untuk pernikahan dan event besar, kami sangat menyarankan booking <strong>minimal 3–6 bulan sebelum hari H</strong> 
+            agar proses perencanaan dan persiapan bisa maksimal. Untuk event skala kecil seperti ulang tahun atau wisuda, 
+            booking <strong>1–2 bulan sebelumnya</strong> sudah cukup. 
+            Slot kami terbatas setiap bulannya demi menjaga kualitas di setiap event — so, jangan sampai kehabisan! 😊
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-3">
+        <button class="faq-question" onclick="toggleFAQ('faq-3')" aria-expanded="false" aria-controls="faq-answer-3">
+          <span class="faq-q-text">Bagaimana sistem pembayarannya?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-3" role="region">
+          <p>
+            Sistem pembayaran kami dirancang agar mudah dan aman bagi kedua pihak:
+            <br><br>
+            <strong>• Down Payment (DP) 50%</strong> — dibayar saat penandatanganan kontrak / konfirmasi booking untuk mengamankan tanggal Anda.<br>
+            <strong>• Pelunasan 50%</strong> — dibayar paling lambat H-3 sebelum hari acara.<br>
+            <br>
+            Kami menerima transfer bank, e-wallet (GoPay, OVO, Dana), dan tunai. Setiap transaksi disertai bukti kwitansi resmi.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-4">
+        <button class="faq-question" onclick="toggleFAQ('faq-4')" aria-expanded="false" aria-controls="faq-answer-4">
+          <span class="faq-q-text">Apakah harga bisa disesuaikan dengan budget kami?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-4" role="region">
+          <p>
+            <strong>Tentu!</strong> Kami percaya setiap orang berhak mendapatkan momen yang indah, apapun budgetnya. 
+            Tim kami akan bekerja sama dengan Anda untuk merancang konsep terbaik yang sesuai dengan anggaran yang tersedia. 
+            Konsultasi awal kami <strong>GRATIS</strong> — tidak ada kewajiban apapun. Hubungi kami dan ceritakan impian Anda!
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-5">
+        <button class="faq-question" onclick="toggleFAQ('faq-5')" aria-expanded="false" aria-controls="faq-answer-5">
+          <span class="faq-q-text">Apakah kami bisa melihat contoh desain sebelum memutuskan?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-5" role="region">
+          <p>
+            <strong>Pastinya!</strong> Setelah sesi konsultasi awal, tim desain kami akan menyiapkan <em>mood board</em> dan 
+            referensi visual yang sesuai dengan visi Anda. Untuk paket Gold dan Platinum, kami juga menyediakan 
+            <strong>3D rendering konsep</strong> agar Anda bisa membayangkan tampilan akhir dekorasi sebelum hari H. 
+            Revisi desain selalu kami akomodasi hingga Anda puas!
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-6">
+        <button class="faq-question" onclick="toggleFAQ('faq-6')" aria-expanded="false" aria-controls="faq-answer-6">
+          <span class="faq-q-text">Bagaimana jika terjadi perubahan rencana atau pembatalan?</span>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer" id="faq-answer-6" role="region">
+          <p>
+            Kami memahami bahwa rencana bisa berubah. Kebijakan kami:
+            <br><br>
+            <strong>• Perubahan tanggal:</strong> Bisa dilakukan maksimal H-30, subject to availability, tanpa biaya tambahan.<br>
+            <strong>• Pembatalan &gt;30 hari sebelum acara:</strong> DP dapat dikembalikan 50%.<br>
+            <strong>• Pembatalan &lt;30 hari:</strong> DP tidak dapat dikembalikan (karena material sudah dipesan).<br>
+            <br>
+            Detail lengkap tertera dalam kontrak yang kami berikan. Transparansi adalah prioritas kami.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT / CTA ==================== -->
+  <section id="contact" aria-label="Contact Section">
+    <div class="contact-ornament">❧</div>
+
+    <div class="section-header reveal">
+      <span class="section-badge">Hubungi Kami</span>
+      <h2 class="section-title">Siap Wujudkan Impianmu?</h2>
+      <p class="section-subtitle">
+        Konsultasikan kebutuhanmu sekarang — gratis, tanpa syarat, tanpa tekanan. 
+        Tim kami siap membantu kamu merencanakan acara yang tak terlupakan.
+      </p>
+    </div>
+
+    <div class="cta-buttons reveal">
+      <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20dekorasi%20acara%20saya.%20Boleh%20minta%20informasinya%3F" 
+         target="_blank" rel="noopener"
+         class="cta-whatsapp" id="contact-wa-btn">
+        <span class="wa-icon">📱</span>
+        Konsultasi Gratis via WhatsApp
+      </a>
+    </div>
+
+    <div class="socmed-row reveal">
+      <a href="https://www.instagram.com/ryandecoration/" target="_blank" rel="noopener" class="socmed-link" id="ig-link" aria-label="Instagram Ryan Decoration">
+        <div class="socmed-icon">📷</div>
+        <span class="socmed-label">Instagram</span>
+      </a>
+      <a href="https://www.tiktok.com/@ryan.decoration" target="_blank" rel="noopener" class="socmed-link" id="tiktok-link" aria-label="TikTok Ryan Decoration">
+        <div class="socmed-icon">🎵</div>
+        <span class="socmed-label">TikTok</span>
+      </a>
+      <a href="https://wa.me/6281333137655" target="_blank" rel="noopener" class="socmed-link" id="wa-link" aria-label="WhatsApp Ryan Decoration">
+        <div class="socmed-icon">💬</div>
+        <span class="socmed-label">WhatsApp</span>
+      </a>
+    </div>
+
+    <div class="contact-info-row reveal">
+      <div class="contact-info-item">
+        <span class="contact-info-icon">📱</span>
+        <span class="contact-info-label">WhatsApp</span>
+        <span class="contact-info-value">0813-3313-7655</span>
+      </div>
+      <div class="contact-info-item">
+        <span class="contact-info-icon">📷</span>
+        <span class="contact-info-label">Instagram</span>
+        <span class="contact-info-value">@ryandecoration</span>
+      </div>
+      <div class="contact-info-item">
+        <span class="contact-info-icon">🎵</span>
+        <span class="contact-info-label">TikTok</span>
+        <span class="contact-info-value">@ryan.decoration</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer role="contentinfo">
+    <div class="footer-logo">Ryan Decoration</div>
+    <p class="footer-copy">© 2025 Ryan Decoration. Hak Cipta Dilindungi.</p>
+    <div class="footer-links">
+      <a href="#hero">Beranda</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#contact">Kontak</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6281333137655?text=Halo%20Ryan%20Decoration%2C%20saya%20ingin%20konsultasi%20gratis!" 
+     target="_blank" rel="noopener"
+     class="float-wa" id="float-wa-btn"
+     aria-label="Chat WhatsApp Ryan Decoration">
+    💬
+  </a>
+
+  <!-- ==================== PORTFOLIO MODAL ==================== -->
+  <div id="portfolio-modal" class="portfolio-modal" aria-hidden="true">
+    <div class="modal-overlay" onclick="closePortfolioModal()"></div>
+    <div class="modal-container">
+      <button class="modal-close" onclick="closePortfolioModal()" aria-label="Tutup modal">×</button>
+      <div id="modal-content-body" class="modal-content-body">
+        <!-- Content diinjeksi via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
